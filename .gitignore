@@ -1,0 +1,30 @@
+# Jupyter Notebook checkpoints & local runtime
+.ipynb_checkpoints/
+*.py[cod]
+__pycache__/
+*.egg-info/
+build/
+dist/
+.env
+.venv/
+venv/
+*.log
+
+# Large data files & intermediate artifacts (archived on Zenodo)
+*.csv
+*.parquet
+*.h5
+*.hdf5
+*.pkl
+*.pickle
+*.joblib
+*.ubj
+*.bin
+*.npz
+*.npy
+*.tar*
+*.zip
+*.gz
+
+# Allow frozen JSON model(s)
+!*.json
